@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felia Putri Febrianti | My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>Felia.</h2>
+            <a href="#about">Tentang Saya</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <p>WELCOME TO MY PERSONAL WEBSITE</p>
+            <h1>Halo, Saya <span>Felia Putri Febrianti</span></h1>
+            <h3>Mahasiswa Sistem Informasi</h3>
+            <p>
+                Universitas Hamzanwadi
+            </p>
+            <a href="#about" class="tombol">Kenali Saya</a>
+        </section>
+
+        <section id="about" class="about">
+            <h2>Tentang Saya</h2>
+
+            <img src="foto-felia.jpg"
+                 alt="Foto profil Felia Putri Febrianti">
+
+            <p>
+                Halo! Nama saya Felia Putri Febrianti.
+                Saya merupakan mahasiswa Program Studi
+                Sistem Informasi di Universitas Hamzanwadi.
+                Saat ini saya sedang belajar mengenai teknologi
+                informasi dan pengembangan website.
+            </p>
+
+            <p><b>NIM:</b> 250601067</p>
+            <p><b>Kelas:</b> 3. C</p>
+            <p><b>Program Studi:</b> Sistem Informasi</p>
+        </section>
+
+        <section class="interests">
+            <h2>Hobi dan Minat Saya</h2>
+
+            <ul>
+                <li>Membaca</li>
+                <li>Menonton</li>
+                <li>Mempelajari teknologi</li>
+            </ul>
+        </section>
+
+        <section class="favorite">
+            <h2>Website Favorit</h2>
+            <p>Salah satu website yang saya gunakan untuk belajar:</p>
+
+            <a href="https://github.com" target="_blank">
+                Kunjungi GitHub
+            </a>
+        </section>
+
+        <section class="contact">
+            <h2>Contact Me</h2>
+            <p>Terima kasih sudah mengunjungi website saya!</p>
+
+            <input type="text" id="nama"
+                   placeholder="Masukkan nama kamu">
+
+            <button type="button"
+                    onclick="sapaPengunjung()">
+                Submit
+            </button>
+
+            <p id="pesan"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 Felia Putri Febrianti | My Personal Website</p>
+    </footer>
+
+    <script>
+        function sapaPengunjung() {
+            let nama = document.getElementById("nama").value;
+
+            if (nama.trim() !== "") {
+                document.getElementById("pesan").innerHTML =
+                    "Halo " + nama + ", terima kasih sudah berkunjung!";
+            } else {
+                alert("Silakan masukkan nama terlebih dahulu.");
+            }
+        }
+    </script>
+
+</body>
+</html>
