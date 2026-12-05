@@ -1,0 +1,95 @@
+/* Element Selector */
+body {
+    background-color: #f0f4f8;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    margin: 0;
+    padding: 0;
+}
+
+/* Element Selector */
+header {
+    background-color: #123b66;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+/* Class Selector */
+.hero {
+    background-color: #dceeff;
+    text-align: center;
+    padding: 60px 20px;
+    margin: 20px;
+    border: 1px solid #b5d5f0;
+}
+
+/* Element Selector */
+h1 {
+    color: #123b66;
+    font-size: 32px;
+}
+
+/* Class Selector */
+.tombol {
+    display: inline-block;
+    background-color: #123b66;
+    color: white;
+    padding: 10px 20px;
+    margin: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+/* Class Selector */
+.about,
+.interests,
+.favorite,
+.contact {
+    background-color: white;
+    margin: 20px;
+    padding: 25px;
+    border: 1px solid #cccccc;
+    text-align: center;
+}
+
+/* ID Selector */
+#about {
+    color: #333333;
+}
+
+/* Element Selector */
+img {
+    width: 200px;
+    height: 200px;
+    border: 2px solid #123b66;
+    border-radius: 50%;
+}
+
+/* Element Selector */
+p {
+    font-size: 16px;
+}
+
+/* Class Selector */
+.interests ul {
+    display: inline-block;
+    text-align: left;
+}
+
+/* Element Selector */
+button {
+    background-color: #123b66;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Element Selector */
+footer {
+    background-color: #123b66;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
